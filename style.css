@@ -13,3 +13,17 @@ html{scroll-behavior:smooth;scroll-padding-top:24px}body{font-variant-numeric:ta
 .skip{top:0;transform:translateY(-160%)}.skip:focus-visible{top:10px;transform:translateY(0)}.skip:focus:not(:focus-visible){transform:translateY(-160%)}
 
 .report h1:focus{outline:none}
+
+/* Round 2: original coloured SVG navigation and a more grounded board composition. */
+.nav-icon{width:26px;height:26px;flex-shrink:0;filter:drop-shadow(0 2px 1px #0003)}.side-item{gap:10px}
+.opening-name small{font-weight:400}.opening .eco{font-size:9px}.opening-name{line-height:1.45}
+.geo-progress-row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:10px;color:#aaa69f;margin:14px 0 6px;min-height:24px}
+.geo-inline{background:none;border:0;box-shadow:none;text-shadow:none;color:#b6d38d;border-radius:3px;padding:3px 0;font-size:11px;white-space:nowrap}
+.geo-progress{display:block;width:100%;height:3px;appearance:none;border:0;border-radius:4px;overflow:hidden;background:#48443e;accent-color:#81b64c}
+.geo-progress::-webkit-progress-bar{background:#48443e}.geo-progress::-webkit-progress-value{background:#81b64c}.geo-progress::-moz-progress-bar{background:#81b64c}
+.geo-status{margin:9px 0;font-size:10px;line-height:1.65}.error-hint{font-size:12px;line-height:1.6;margin:10px 0;color:#d2bdb3}.error-actions{display:flex;align-items:center;gap:22px;font-size:12px;margin-top:15px}.error-actions .secondary{padding:9px 17px}
+.archive-progress{margin:20px 0;padding:13px 17px;background:#3a382e;border-radius:6px;color:#d4cfb3;font-size:12px}
+.v1 .chess-art{height:390px}.v1 .hero-knight{width:205px;height:205px;left:111px;top:67px;filter:drop-shadow(7px 10px 4px #0005)}.santa-hat{width:111px;left:129px;top:38px;transform:rotate(-10deg)}
+.hero-pawn{left:291px;top:222px;width:99px}.art-label{bottom:0;left:102px;transform:rotate(-4deg)}.o1{right:18px;top:10px}.o2{right:-5px;top:69px}
+@media(max-width:600px){.v1 .hero .chess-art{height:390px;margin-bottom:-65px;margin-top:10px;transform:scale(.78)}.art-label{bottom:0;left:105px;font-size:13px;padding:11px 19px}.v1 .hero-knight{left:111px;top:67px;width:205px;height:205px}.santa-hat{left:129px;top:38px;width:111px}.hero-pawn{width:99px;left:291px;top:222px}.opening-name small{font-size:9px}.geo-progress-row{font-size:10px}.error-actions{gap:18px}}
+@media(max-width:360px){.v1 .hero .chess-art{transform:scale(.68);margin-bottom:-100px}}
