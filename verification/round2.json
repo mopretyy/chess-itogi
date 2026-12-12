@@ -1,0 +1,36 @@
+[
+  {
+    "label": "desktop",
+    "fixture": "passed, monthly/accuracy/castling/game-length independently reconciled",
+    "allTime": 1855,
+    "year2026": 1677,
+    "layout": "no horizontal overflow; hero label below knight",
+    "calendar": "Europe/Kyiv UTC+2",
+    "openings": "white Vienna / grouped black French",
+    "geography": "automatic; frequent first; max2; stop/resume; local cache; synthetic India",
+    "share": "tested",
+    "lazyArchives": "2026 first; missing 2025 only after all-time"
+  },
+  {
+    "label": "mobile",
+    "fixture": "passed, monthly/accuracy/castling/game-length independently reconciled",
+    "allTime": 1855,
+    "year2026": 1677,
+    "layout": "no horizontal overflow; hero label below knight",
+    "calendar": "Europe/Kyiv UTC+2",
+    "openings": "white Vienna / grouped black French",
+    "geography": "automatic; frequent first; max2; stop/resume; local cache; synthetic India",
+    "share": "tested",
+    "lazyArchives": "2026 first; missing 2025 only after all-time"
+  },
+  {
+    "states": "404,403,retry,advice,example,empty,320px,keyboard skip,cancel stale response,768/1024 layout passed",
+    "og": {
+      "status": 200,
+      "type": "image/png",
+      "width": 1200,
+      "height": 630
+    },
+    "consoleErrors": []
+  }
+]

@@ -57,3 +57,10 @@ npm start
 ## Обновление опубликованной версии
 
 После проверок и публикации изменения в main обнови копию docs/ в gh-pages: `git subtree split --prefix=docs -b pages-release-<номер>` и `git push origin pages-release-<номер>:gh-pages`. Не меняй настройки Pages и не заменяй main только файлами сайта. Дождись dynamic workflow «pages build and deployment», затем открой публичную страницу её кнопками. Для GitHub из Viktor используй подключённые git-инструменты.
+
+
+## Последнее состояние — раунд 2
+
+Проверенный код интерфейса: `714670e`, Pages deploy `48914253766` success. Дебюты — по семействам URL и отдельно за цвет, календарь — местное время, страны — автоматическая фоновая очередь с остановкой; первоначально только архивы 2026. В API нет зависимости от `AbortSignal.any`. Полный публичный fixture E2E и 15 unit-тестов прошли; краткий машинный журнал — `verification/round2.json`, границы проверки — `VERIFICATION.md`.
+
+OG-исходник: `tools/render-og.mjs`. Для пересоздания изображения запусти `npm start`, затем `npx playwright install chromium && node tools/render-og.mjs` в другом терминале. Он использует включённые свободные шрифт и SVG; лицензию составной картинки см. в `THIRD_PARTY.md`.
