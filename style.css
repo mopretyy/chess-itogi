@@ -11,3 +11,5 @@ html{scroll-behavior:smooth;scroll-padding-top:24px}body{font-variant-numeric:ta
 
 /* Keep keyboard focus visible without leaking the off-screen skip link into full-page captures. */
 .skip{top:0;transform:translateY(-160%)}.skip:focus-visible{top:10px;transform:translateY(0)}.skip:focus:not(:focus-visible){transform:translateY(-160%)}
+
+.report h1:focus{outline:none}
